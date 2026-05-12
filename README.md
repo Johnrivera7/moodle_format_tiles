@@ -17,13 +17,18 @@ Once installed:
 
 ## Branches
 
-At the time of writing (October 2025) the following branches were being maintained:
+At the time of writing (May 2026) the following branches were being maintained:
 
 | Moodle version | Tiles branch    |
 |----------------|-----------------|
 | 4.5 LTS        | moodle45        |
 | 5.0            | moodle50        |
 | 5.1            | master/moodle51 |
+| 5.2            | main / moodle52-support |
+
+This repository is a community fork that adds Moodle 5.2 support for the Tiles course format. It requires Moodle 5.2.0 or later, as declared in `version.php`.
+
+For Moodle 5.2, JavaScript modals were migrated from the removed `core/modal_factory` module to `core/modal`, including the tile icon picker and course module modals.
 
 The following branches are in the repo but are no longer receiving updates:
 
@@ -38,7 +43,7 @@ The following branches are in the repo but are no longer receiving updates:
 (*The moodle41 branch was used for both Moodle 4.0 and 4.1)
 
 ## Compatibility and Support
-This version of the plugin is compatible with the Moodle version specified in the plugin's version.php file (under $plugin->supported).  Other versions are available for prior versions of Moodle.
+This version of the plugin is compatible with the Moodle version specified in the plugin's version.php file (under $plugin->supported). This fork targets Moodle 5.2 only. Other versions are available for prior versions of Moodle from the upstream Tiles repository.
 
 It supports the Privacy API.
 
